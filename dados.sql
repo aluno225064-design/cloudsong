@@ -12,7 +12,9 @@ CREATE TABLE usuarios (
 INSERT INTO usuarios (nome, email, senha) 
 VALUES ('Artista Teste', 'teste@email.com', '123456');
 
-USE soundcloud_clone;
+-- Tabela de musicas
+
+
 
 CREATE TABLE IF NOT EXISTS musicas (
     id INT AUTO_INCREMENT PRIMARY KEY,
