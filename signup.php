@@ -57,7 +57,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <body>
 
     <header>
-        <a href="index.php" class="logo"><span>ılılı</span> MEUSOUND</a>
+        <a href="index.php" class="logo"><span>ılılı</span> CLOUDsong</a>
     </header>
 
     <div class="login-container">
