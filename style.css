@@ -34,7 +34,7 @@ header {
 
 .logo span {
     color: #ff5500; /* Laranja clássico */
-    
+
 }
 .logo:hover {
     color: #ff5500; 
@@ -75,6 +75,7 @@ header {
 .btn-primary {
     background-color: #d6591b86;  
     color: #fff;
+    
 }
 
 .btn-primary:hover {
